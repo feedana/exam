@@ -1,0 +1,48 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url("bg.webp") no-repeat center center/cover;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(146, 179, 201, 0.8);
+    padding: 25px;
+    width: 400px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.accordion-item {
+    margin-bottom: 10px;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 15px;
+    background: #111825;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: background 0.3s;
+}
+
+.accordion-header:hover {
+    background: #c78e1d;
+}
+
+.accordion-content {
+    background: #f9f9f9;
+    max-height: 0;
+    overflow: hidden;
+    border-radius: 0 0 6px 6px;
+    transition: max-height 0.3s ease;
+}
+

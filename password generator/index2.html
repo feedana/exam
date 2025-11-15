@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Password Generator</h2>
+
+    <input type="text" id="password" placeholder="Generated password" readonly>
+    <input type="number" id="length" class="num" min="6" max="14" placeholder="Length">
+
+    <label><input type="checkbox" id="lowercase" checked> small</label>
+    <label><input type="checkbox" id="uppercase" checked> Capital</label>
+    <label><input type="checkbox" id="numbers" checked> Number</label>
+    <label><input type="checkbox" id="symbols" checked> Symbol</label>
+
+    <button id="generateBtn">Generate</button>
+</div>
+
+<script src="app2.js"></script>
+</body>
+</html>
